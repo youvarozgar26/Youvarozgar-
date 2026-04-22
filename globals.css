@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary: #1e3a8a;
+  --accent: #f97316;
+}
+
+body {
+  color: #1f2937;
+  background: #ffffff;
+  font-family: system-ui, -apple-system, sans-serif;
+  padding-bottom: 70px;
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-[#1e3a8a] text-white font-black py-5 px-8 rounded-2xl text-xl flex items-center justify-center gap-3 shadow-lg hover:bg-[#1e40af] transition-all active:scale-95;
+  }
+  .btn-accent {
+    @apply bg-[#f97316] text-white font-black py-5 px-8 rounded-2xl text-xl flex items-center justify-center gap-3 shadow-lg hover:bg-[#ea580c] transition-all active:scale-95;
+  }
+  .card {
+    @apply bg-white p-8 rounded-3xl shadow-xl border border-gray-100;
+  }
+  .input-field {
+    @apply w-full p-4 rounded-xl border-2 border-gray-100 focus:border-blue-500 outline-none text-lg transition-colors bg-gray-50;
+  }
+}
